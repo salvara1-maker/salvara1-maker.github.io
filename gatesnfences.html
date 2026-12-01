@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GatesnFences Redesign | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f5f7f6;
+      color: #1c2925;
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+
+    main {
+      width: min(72rem, 92%);
+      margin: auto;
+      padding: 2rem 0 4rem;
+    }
+
+    header, section {
+      margin-top: 1rem;
+      padding: clamp(1.25rem, 4vw, 2.75rem);
+      border-radius: 1rem;
+    }
+
+    header { background: #173c32; color: white; }
+
+    h1 {
+      font-size: clamp(2.2rem, 6vw, 4rem);
+      line-height: 1.1;
+      margin: .4rem 0 1rem;
+    }
+
+    h2 { margin-top: 0; line-height: 1.25; }
+    section { background: white; }
+    a { color: #145744; text-underline-offset: .2em; }
+
+    .comparison {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    figure { margin: 0; }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid #d4ded9;
+      border-radius: .5rem;
+    }
+
+    figcaption { margin-top: .6rem; }
+
+    .button {
+      display: inline-block;
+      padding: .7rem 1rem;
+      border-radius: .5rem;
+      background: #173c32;
+      color: white;
+    }
+
+    @media (max-width: 42rem) {
+      .comparison { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <nav aria-label="Portfolio">
+      <a href="index.html">Back to my portfolio</a>
+    </nav>
+
+    <header>
+      <p>Team web design project</p>
+      <h1>GatesnFences Redesign</h1>
+      <p>Our team redesigned GatesnFences to make it easier for shoppers
+        to look through their gate options.</p>
+    </header>
+
+    <section>
+      <h2>The Problem</h2>
+      <p>The original GatesnFences homepage had a lot of information
+        packed together. It showed gates, gate openers, remotes, and
+        other parts on the same page. If you were visiting for the
+        first time and just wanted to look at driveway gates, it could
+        be hard to figure out where to click. Our goal was to make it
+        easier for shoppers to find what they came for.</p>
+      <p><a href="https://gatesnfences.com/">View the original website</a></p>
+    </section>
+
+    <section>
+      <h2>What We Changed and Why</h2>
+      <p>We gave each page a clear job. The homepage gives shoppers a
+        place to start. The Gates page lets them look through gate
+        options, and the Cart has its own page so it’s easy to find.
+        We also added a menu that opens and closes on phones so it
+        takes up less space on a small screen.</p>
+
+      <div class="comparison">
+        <figure>
+          <img src="original-homepage.png"
+               alt="Original GatesnFences homepage with product descriptions and links">
+          <figcaption><strong>Before.</strong> The old homepage showed
+            several types of products and long descriptions in one place.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="redesigned-homepage.png"
+               alt="Redesigned GatesnFences homepage">
+          <figcaption><strong>After.</strong> The new homepage gives
+            shoppers a clearer place to start looking for gates.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>My Contribution</h2>
+      <p>I helped my team redesign the GatesnFences with the cart page so shoppers could easily see what
+    they added. I also helped set up the form on the Contact page so
+    people could tell where to type their information and message.
+    I added pictures to the site and changed their size and position
+    so they fit next to the text and the pages looked neat</p>
+    
+    </section>
+
+    <section>
+      <h2>Testing and Feedback</h2>
+       <p>One piece of feedback we got was that the page looked plain because
+    it was mostly white. We added green accents to give the site some
+    color and help parts of the page stand out.</p>
+  <p>We also found that the search bar showed suggestions before anyone
+    typed anything. We changed it so suggestions only show up after
+    someone starts typing. That way, the suggestions match what the
+    shopper is looking for.</p>
+
+    <section>
+      <h2>The Final Website</h2>
+      <p>The finished website gives shoppers a clear path from the
+        homepage to the Gates page and Cart. You can try it using
+        the link below.</p>
+      <a class="button" href="https://ss57-gg.github.io/IntDesignTeam7/index.html">
+        View the live GatesnFences redesign
+      </a>
+    </section>
+  </main>
+</body>
+</html>
